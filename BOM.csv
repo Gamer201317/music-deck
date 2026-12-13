@@ -1,0 +1,12 @@
+Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes
+oled,Part,1,4.00,4.00,https://www.tinytronics.nl/nl/displays/oled/0.91-inch-oled-display-128*32-pixels-wit-i2c,tinytronics,Grant,1 i already have
+switches,Part,10,0.34,3.40,https://www.maxgaming.com/en/switches/gateron-ks-33-low-profile-bamboo-clicky-switch,maxgaming,Grant,
+leds,Part,8,1.27,10.16,https://42keebs.eu/shop/parts/components/sk6812-ws2812b-rgb-led-modules/?attribute_type=SK6812+MINI-E+%283228%29,42keebs,Grant,
+rotary encoder,Part,2,0.75,1.50,https://www.tinytronics.nl/nl/schakelaars/manuele-schakelaars/rotary-encoders/rotary-encoder-ec11-20mm,tinytronics,Grant,
+pcb's,PCB,1,9.54,9.54,https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010,jlcpcb,Grant,
+front plate,Part,1,10.00,10.00,https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010,jlccnc,Grant,i dont know the price bacause it needs to be reviewed by a human
+jlcpcb shipping,Shipping,1,11.26,11.26,https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010,jlcpcb,Grant,
+jlcpcb tax,Tax or fee,1,14.42,14.42,https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010,jlcpcb,Grant,
+maxgaming shipping,Shipping,1,8.71,8.71,https://www.maxgaming.com/cgi-bin/ibutik/AIR_ibutik.fcgi?funk=bestall_steg1#,maxgaming,Grant,
+leds shipping,Shipping,1,11.13,11.13,https://42keebs.eu/basket/,42keebs,Grant,
+Total,,,,84.12,,,,
