@@ -1,0 +1,209 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f6fd0cdf-3958-4180-8cfe-30fc572fe825")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 77.47 51.435)
+		(size 19.05 12.065)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6a10b9d1-a214-4f63-8ea8-5cf3bc6f4ffc")
+		(property "Sheetname" "Leds"
+			(at 77.47 50.7234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LEds.kicad_sch"
+			(at 77.47 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "blinkyboaard"
+				(path "/f6fd0cdf-3958-4180-8cfe-30fc572fe825"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 163.83 50.8)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7d816f39-638a-41ca-8f1a-1216eff3dfc5")
+		(property "Sheetname" "left"
+			(at 163.83 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "left.kicad_sch"
+			(at 163.83 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "blinkyboaard"
+				(path "/f6fd0cdf-3958-4180-8cfe-30fc572fe825"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 128.27 50.8)
+		(size 30.48 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7f76bfe7-0640-4f60-8852-e9a06abd483d")
+		(property "Sheetname" "rigth"
+			(at 128.27 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "switcholedrotary.kicad_sch"
+			(at 128.27 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "blinkyboaard"
+				(path "/f6fd0cdf-3958-4180-8cfe-30fc572fe825"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 102.235 51.435)
+		(size 22.225 12.065)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ff2cba35-b435-48bb-b958-6a29bf07fcfe")
+		(property "Sheetname" "micro controller"
+			(at 102.235 50.7234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 102.235 64.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 102.235 51.435 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "blinkyboaard"
+				(path "/f6fd0cdf-3958-4180-8cfe-30fc572fe825"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
